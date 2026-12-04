@@ -1,4 +1,4 @@
-package br.com.alura.aoc4j.audio;
+package br.com.paulo.aoc4j.audio;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 import okhttp3.*;

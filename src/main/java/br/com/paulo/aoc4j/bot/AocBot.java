@@ -1,11 +1,9 @@
-package br.com.alura.aoc4j.bot;
+package br.com.paulo.aoc4j.bot;
 
-import br.com.alura.aoc4j.audio.AudioService;
-import br.com.alura.aoc4j.notion.NotionAgent;
-import dev.langchain4j.model.openai.OpenAiChatModel;
+import br.com.paulo.aoc4j.audio.AudioService;
+import br.com.paulo.aoc4j.notion.NotionAgent;
 import okhttp3.OkHttpClient;
 import okhttp3.Request;
-import org.apache.commons.lang3.StringUtils;
 import org.telegram.telegrambots.longpolling.interfaces.LongPollingUpdateConsumer;
 import org.telegram.telegrambots.meta.api.methods.GetFile;
 import org.telegram.telegrambots.meta.api.methods.send.SendMessage;
@@ -86,7 +84,8 @@ public class AocBot implements LongPollingUpdateConsumer {
 
     private void sendMessage(long chatID, String msg) {
         try {
-            client.execute(SendMessage.builder().chatId(chatID).text(msg).build());
+           var retorno =  client.execute(SendMessage.builder().chatId(chatID).text(msg).build());
+            System.out.println("[AOCBOT] : " + retorno.getText());
         } catch (TelegramApiException ex) {
             throw new RuntimeException("AOC4J_BOT - Erro: " + ex.getMessage());
         }

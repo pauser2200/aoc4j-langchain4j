@@ -1,7 +1,8 @@
-package br.com.alura.aoc4j.notion;
+package br.com.paulo.aoc4j.notion;
 
-import br.com.alura.aoc4j.dto.request.*;
-import br.com.alura.aoc4j.dto.response.NotionResponse;
+import br.com.paulo.aoc4j.dto.request.*;
+import br.com.paulo.aoc4j.dto.request.*;
+import br.com.paulo.aoc4j.dto.response.NotionResponse;
 import com.fasterxml.jackson.databind.DeserializationFeature;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import okhttp3.*;
@@ -53,7 +54,6 @@ public class NotionClient {
             Response resp = httpClient.newCall(request).execute();
 
             if (resp.code() != 200) {
-                System.out.println("[NOTIONCLIENT] - ERROR - " + resp.body().string());
                 throw new RuntimeException("Erro ao conectar API do Notion");
             }
         } catch (Exception ex) {

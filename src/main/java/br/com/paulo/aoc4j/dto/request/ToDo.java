@@ -1,4 +1,4 @@
-package br.com.alura.aoc4j.dto.request;
+package br.com.paulo.aoc4j.dto.request;
 
 import com.fasterxml.jackson.annotation.JsonProperty;
 

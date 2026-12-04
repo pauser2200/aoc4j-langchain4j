@@ -1,4 +1,4 @@
-package br.com.alura.aoc4j.notion;
+package br.com.paulo.aoc4j.notion;
 
 import dev.langchain4j.agent.tool.P;
 import dev.langchain4j.agent.tool.Tool;

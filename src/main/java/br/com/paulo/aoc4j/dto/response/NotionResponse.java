@@ -1,6 +1,5 @@
-package br.com.alura.aoc4j.dto.response;
+package br.com.paulo.aoc4j.dto.response;
 
-import java.time.OffsetDateTime;
 import java.util.List;
 
 public record NotionResponse(

@@ -1,4 +1,4 @@
-package br.com.alura.aoc4j.dto.response;
+package br.com.paulo.aoc4j.dto.response;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 

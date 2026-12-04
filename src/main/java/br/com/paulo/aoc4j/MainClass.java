@@ -1,9 +1,9 @@
-package br.com.alura.aoc4j;
+package br.com.paulo.aoc4j;
 
-import br.com.alura.aoc4j.bot.AocBot;
-import br.com.alura.aoc4j.notion.NotionAgent;
-import br.com.alura.aoc4j.notion.NotionClient;
-import br.com.alura.aoc4j.notion.NotionTools;
+import br.com.paulo.aoc4j.bot.AocBot;
+import br.com.paulo.aoc4j.notion.NotionAgent;
+import br.com.paulo.aoc4j.notion.NotionClient;
+import br.com.paulo.aoc4j.notion.NotionTools;
 import dev.langchain4j.memory.chat.ChatMemoryProvider;
 import dev.langchain4j.memory.chat.MessageWindowChatMemory;
 import dev.langchain4j.model.openai.OpenAiChatModel;

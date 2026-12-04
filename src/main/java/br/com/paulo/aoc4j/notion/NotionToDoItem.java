@@ -1,4 +1,4 @@
-package br.com.alura.aoc4j.notion;
+package br.com.paulo.aoc4j.notion;
 
 public record NotionToDoItem(String text, boolean checked) {
 }
