@@ -17,8 +17,8 @@ import org.telegram.telegrambots.meta.generics.TelegramClient;
 import java.util.Objects;
 
 public class MainClass {
-    public static void main(String[] args) throws Exception{
-        System.out.println("AOC4J - initialiing...");
+    static void main(String[] args) throws Exception{
+        System.out.println("AOC4J - Inicializando...");
 
 
         final String OPENIA_API_KEY = System.getenv("OPENAI-API-KEY");
@@ -39,11 +39,11 @@ public class MainClass {
         NotionClient notionClient = new NotionClient(NOTION_TOKEN, NOTION_PAGE_ID);
 
 
-        // vou criar meu agente de software Langchain4j
+        // Agente de software Langchain4j
         String systemPrompt = new String(Objects.requireNonNull(MainClass.class.getResourceAsStream("/agent.md")).readAllBytes());
         NotionTools tolls = new NotionTools(notionClient);
         //Cria uma memória com 20 frases.
-        ChatMemoryProvider memoryProvider = memoriId -> MessageWindowChatMemory.withMaxMessages(20);
+        ChatMemoryProvider memoryProvider = _ -> MessageWindowChatMemory.withMaxMessages(20);
         NotionAgent notionAgent = AiServices.builder(NotionAgent.class)
                 .chatModel(chat)
                 .tools(tolls)
